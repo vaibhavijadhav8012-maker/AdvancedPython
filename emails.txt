@@ -1,0 +1,3 @@
+For queries, contact alice@gmail.com or bob.patil@yahoo.com.
+You can also write to support@company.in.
+Invalid addresses: user@com and abc.com.
